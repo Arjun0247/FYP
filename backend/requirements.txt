@@ -1,0 +1,12 @@
+flask
+flask-cors
+tensorflow
+opencv-python
+pillow
+numpy
+flask-jwt-extended
+google-auth
+google-auth-oauthlib
+google-auth-httplib2
+google-api-python-client
+requests
